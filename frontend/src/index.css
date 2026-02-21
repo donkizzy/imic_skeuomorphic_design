@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  @apply bg-gray-100 min-h-screen flex justify-center items-start pt-10;
+}
+
+#root {
+  @apply w-full max-w-md bg-white min-h-screen shadow-lg rounded-xl overflow-hidden;
+}

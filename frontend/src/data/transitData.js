@@ -1,0 +1,38 @@
+export const transitData = [
+  {
+    id: '1',
+    type: 'subway',
+    name: 'Red Line',
+    destination: 'Alewife',
+    time: '1 min',
+    status: 'On time',
+    color: 'bg-red-600',
+  },
+  {
+    id: '2',
+    type: 'bus',
+    name: '1',
+    destination: 'Harvard',
+    time: '5 min',
+    status: 'On time',
+    color: 'bg-yellow-400',
+  },
+  {
+    id: '3',
+    type: 'subway',
+    name: 'Green Line',
+    destination: 'Lechmere',
+    time: 'Now',
+    status: 'On time',
+    color: 'bg-green-600',
+  },
+  {
+    id: '4',
+    type: 'bus',
+    name: '66',
+    destination: 'Harvard Sq',
+    time: '12 min',
+    status: 'Delayed',
+    color: 'bg-yellow-400',
+  },
+];
